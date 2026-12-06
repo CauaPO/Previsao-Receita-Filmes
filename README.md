@@ -4,8 +4,7 @@
 
 *Disciplina: Deep Learning*
 
-📓 **Notebook (Google Colab):** [previsao_receita_filmes_deeplearning.ipynb](https://colab.research.google.com/drive/13704Wkjl-FQjux1K1o2wX90It1J6qJUG?usp=sharing)
-📄 **Relatório completo (Google Docs):** [Previsão da Receita de Filmes com Deep Learning](https://docs.google.com/document/d/1Z9mLL35IJbriquSkkft7thNaeB1HkpBdDdUwxO9OU-M)
+📓 **Notebook (Google Colab):** [previsao_receita_filmes_deeplearning.ipynb](https://colab.research.google.com/drive/1LNMbKPkFJwEfZmjVLaclCARo605KltZN?usp=sharing)
 
 ---
 
