@@ -57,7 +57,6 @@ Dataset utilizado: **TMDB 5000 Movie Dataset**, disponível publicamente no Kagg
    - Otimizador Adam (lr=1e-3), perda MSE sobre a receita em escala logarítmica;
    - `EarlyStopping` (paciência de 15 épocas, restaurando melhores pesos), até 200 épocas, *batch size* 32.
 
-> Código completo no notebook: [`previsao_receita_filmes_deeplearning.ipynb`](https://colab.research.google.com/drive/13704Wkjl-FQjux1K1o2wX90It1J6qJUG?usp=sharing)
 
 ## 3. Resultados
 
@@ -66,7 +65,7 @@ Dataset utilizado: **TMDB 5000 Movie Dataset**, disponível publicamente no Kagg
 | Modelo | MAE (US$) | RMSE (US$) | R² |
 |---|---|---|---|
 | Regressão Linear | US$ 145.168.345 | US$ 942.456.699 | -26,100 |
-| Rede Neural (MLP) | US$ 100.279.758 | US$ 240.055.628 | -0,758 |
+| Rede Neural (MLP) | US$ 75.445.786 | US$ 154.051.512 | -0,276 |
 
 *MAE*: erro médio absoluto em dólares. *RMSE*: penaliza mais fortemente erros grandes. *R²*: proporção da variância explicada pelo modelo (quanto mais próximo de 1, melhor).
 
@@ -98,13 +97,5 @@ O objetivo de prever a receita de filmes a partir de orçamento, gênero, elenco
 ## 4. Como reproduzir
 
 1. Abra o notebook no Google Colab (link no topo deste README).
-2. Faça upload do seu `kaggle.json` (Kaggle → Account → Create New API Token) quando solicitado.
+2. Faça upload do seu `kaggle.json` (Kaggle → Settings → API Tokens → Create Legacy API Key) quando solicitado.
 3. Execute as células em ordem — o notebook baixa o dataset, processa os dados, treina os modelos e gera as métricas e os gráficos (`diagnostico.png`, `importancia_atributos.png`).
-
-## 5. Estrutura do repositório
-
-```
-.
-├── README.md
-└── previsao_receita_filmes_deeplearning.ipynb
-```
