@@ -4,7 +4,7 @@
 
 *Disciplina: Deep Learning*
 
-📓 **Notebook (Google Colab):** [previsao_receita_filmes_deeplearning.ipynb](https://colab.research.google.com/drive/1LNMbKPkFJwEfZmjVLaclCARo605KltZN?usp=sharing)
+📓 **Notebook (Google Colab):** [previsao_receita_filmes_deeplearning.ipynb](https://colab.research.google.com/drive/10yAJ1E1EBDNA1SghxlGPlk1gmjhnI-B2?authuser=1#scrollTo=E5oZiCbR5j7r)
 
 ---
 
@@ -99,6 +99,6 @@ Um achado metodológico importante desta rodada é que o desempenho da rede neur
 
 ## 4. Como reproduzir
 
-1. Abra o notebook no Google Colab (link no topo deste README).
+1. Abra o notebook no Google Colab (link no topo deste README) ou faça download do arquivo disponível no repositório para rodar no Colab.
 2. Faça upload do seu `kaggle.json` (Kaggle → Settings → API Tokens → Create Legacy API Key) quando solicitado.
 3. Execute as células em ordem — o notebook baixa o dataset, processa os dados, treina os modelos e gera as métricas e os gráficos (`diagnostico.png`, `importancia_atributos.png`).
